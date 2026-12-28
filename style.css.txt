@@ -1,0 +1,269 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f8fc;
+    color: #20213a;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #5037cf;
+}
+
+.logo span {
+    color: #222;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 22px;
+    font-weight: 500;
+}
+
+.hero {
+    min-height: 440px;
+    background: linear-gradient(120deg, #21145b, #6049db);
+    color: white;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.tag {
+    color: #ffcf65;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ffcf65;
+}
+
+.hero-content p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffcf65;
+    color: #222;
+    padding: 14px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-card {
+    background: white;
+    color: #28204d;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    min-width: 240px;
+    box-shadow: 0 10px 30px #17103d55;
+}
+
+.circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #ebe7ff;
+    color: #5037cf;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.hero-card p {
+    margin-top: 12px;
+    color: #777;
+}
+
+.features, .practice, .dashboard {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.features h2, .practice h2, .dashboard h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #352477;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    padding: 30px 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.emoji {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.card p {
+    margin-top: 12px;
+    color: #777;
+    line-height: 1.6;
+}
+
+.practice {
+    background: #eeecff;
+}
+
+.practice > p {
+    margin-bottom: 25px;
+}
+
+.practice-box {
+    background: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 20px #d5d1ed;
+}
+
+.practice-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin-bottom: 18px;
+}
+
+button {
+    background: #5037cf;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #352477;
+}
+
+.question-box {
+    background: #f5f3ff;
+    padding: 20px;
+    margin: 22px 0;
+    border-radius: 8px;
+    min-height: 65px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.feedback {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f5f3ff;
+    display: none;
+    line-height: 1.7;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat {
+    background: white;
+    padding: 28px;
+    min-width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #ddd;
+}
+
+.stat h3 {
+    color: #5037cf;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #21145b;
+    color: white;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}

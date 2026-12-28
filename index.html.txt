@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InterviewPro - AI Interview Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Interview<span>Pro</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#practice">Practice</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">YOUR SMART INTERVIEW PARTNER</p>
+        <h1>Prepare Smarter.<br><span>Interview Better.</span></h1>
+        <p>Practice technical questions, evaluate your answers
+        and improve your interview skills with intelligent guidance.</p>
+        <a href="#practice" class="btn">Start Practicing</a>
+    </div>
+    <div class="hero-card">
+        <div class="circle">AI</div>
+        <h2>Ready to Practice?</h2>
+        <p>Your next opportunity starts here.</p>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h2>Platform Features</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Technical Questions</h3>
+            <p>Practice questions from different technical subjects.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">🤖</div>
+            <h3>Answer Evaluation</h3>
+            <p>Get feedback on your answers and improve your knowledge.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">📊</div>
+            <h3>Performance Tracking</h3>
+            <p>Track your practice results and progress.</p>
+        </div>
+    </div>
+</section>
+
+<section class="practice" id="practice">
+    <h2>Interview Practice</h2>
+    <p>Select a subject and test your knowledge.</p>
+
+    <div class="practice-box">
+        <label>Select Subject</label>
+        <select id="subject">
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="HTML">HTML</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="DBMS">DBMS</option>
+        </select>
+
+        <button onclick="getQuestion()">Get Question</button>
+
+        <div id="questionBox" class="question-box">
+            <h3>Your question will appear here!</h3>
+        </div>
+
+        <textarea id="answer" placeholder="Write your answer here..."></textarea>
+
+        <button onclick="evaluateAnswer()">Submit Answer</button>
+
+        <div id="feedback" class="feedback"></div>
+    </div>
+</section>
+
+<section class="dashboard" id="dashboard">
+    <h2>Your Practice Dashboard</h2>
+    <div class="stats">
+        <div class="stat">
+            <h3 id="total">0</h3>
+            <p>Questions Attempted</p>
+        </div>
+        <div class="stat">
+            <h3 id="correct">0</h3>
+            <p>Answers Completed</p>
+        </div>
+        <div class="stat">
+            <h3 id="accuracy">0%</h3>
+            <p>Practice Completion</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 InterviewPro | AI Interview Preparation Platform</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
